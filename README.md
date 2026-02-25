@@ -1,6 +1,8 @@
 # Indian-Lok-Sabha-Election-Winner-Prediction-ML-Power-BI-
 Machine learning project predicting Lok Sabha election winners using historical data (2009–2024). Implemented time-based training, handled class imbalance with threshold tuning, enforced one-winner-per-constituency logic, and built a Power BI dashboard for seat share and performance insights.
+
 🏛 Indian Lok Sabha Election Winner Prediction (ML + Power BI)
+
 📌 Project Overview
 
 This project builds a Machine Learning model to predict Lok Sabha election winners using historical election data (2009–2024).
@@ -40,6 +42,7 @@ Provides state-wise political insights
 Demonstrates structured ML workflow for real-world forecasting
 
 📂 Project Structure
+
 Election_Winner_Prediction/
 │
 ├── data/
@@ -136,14 +139,21 @@ Stratified sampling
 Threshold tuning (0.5 → 0.25)
 
 7️⃣ Model Evaluation Metrics
+
 Metric	Value (Approx.)
+
 Accuracy	93%
+
 Precision (Winner)	53%
+
 Recall (Winner)	52%
+
 F1 Score	52%
+
 ROC-AUC	~0.80
 
 📌 Accuracy is high due to class imbalance.
+
 📌 Recall & F1 score are more important for winner prediction.
 
 8️⃣ Election Logic Enforcement
@@ -151,6 +161,7 @@ ROC-AUC	~0.80
 To ensure realism:
 
 ✔ Exactly 1 winner per constituency selected
+
 ✔ Winner chosen based on highest predicted probability
 
 This prevents unrealistic seat counts.
